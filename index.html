@@ -237,6 +237,17 @@
     .card__tag .dot { width: 7px; height: 7px; border-radius: 50%; }
     .card__tag--live .dot { background: var(--primary); animation: pulse 2.4s infinite; }
     .card__tag--soon .dot { background: var(--muted); }
+    .card__tag--building {
+      color: #F5B544;
+      background: rgba(245,181,68,.1);
+      border: 1px solid rgba(245,181,68,.32);
+    }
+    .card__tag--building .dot { background: #F5B544; animation: pulse-amber 2.4s infinite; }
+    @keyframes pulse-amber {
+      0%   { box-shadow: 0 0 0 0 rgba(245,181,68,.55); }
+      70%  { box-shadow: 0 0 0 7px rgba(245,181,68,0); }
+      100% { box-shadow: 0 0 0 0 rgba(245,181,68,0); }
+    }
 
     .card__logo { display: flex; align-items: center; gap: .7rem; margin-bottom: 1rem; }
     .card__logo-mark { width: 38px; height: 38px; display: grid; place-items: center; }
@@ -381,6 +392,10 @@
 
         <!-- Ping Dating — live -->
         <article class="card card--live" data-reveal>
+          <span class="card__tag card__tag--building">
+            <span class="dot" aria-hidden="true"></span>
+            <span data-i18n="badge.building">En construcción</span>
+          </span>
           <div class="card__logo">
             <span class="card__logo-mark" aria-hidden="true">
               <svg viewBox="0 0 32 32" width="38" height="38">
@@ -403,6 +418,10 @@
 
         <!-- Sequro — live -->
         <article class="card card--live" data-reveal>
+          <span class="card__tag card__tag--building">
+            <span class="dot" aria-hidden="true"></span>
+            <span data-i18n="badge.building">En construcción</span>
+          </span>
           <div class="card__logo">
             <span class="card__logo-mark" aria-hidden="true">
               <svg viewBox="0 0 128 128" width="38" height="38">
@@ -486,6 +505,7 @@
         'hero.title': 'Construimos productos que <span class="gradient-text">conectan</span>',
         'products.title': 'Una compañía, varios productos',
         'products.sub': 'Cada producto que construimos comparte la misma idea: tecnología que acerca a las personas.',
+        'badge.building': 'En construcción',
         'ping.desc': 'Una app de citas por proximidad. Descubre a quien está cerca de ti, da likes en secreto y conecta solo cuando es mutuo. Conexiones reales, en el mismo lugar.',
         'ping.link': 'Visitar ping-dating.com',
         'sequro.desc': 'Un gestor de contraseñas con arquitectura zero-knowledge. Tus claves se cifran en tu propio dispositivo y nunca salen de él: ni siquiera nosotros podemos verlas. Seguridad real, sin complicaciones.',
@@ -502,6 +522,7 @@
         'hero.title': 'We build products that <span class="gradient-text">connect</span>',
         'products.title': 'One company, several products',
         'products.sub': 'Every product we build shares the same idea: technology that brings people closer.',
+        'badge.building': 'Building',
         'ping.desc': 'A proximity-based dating app. Discover who is near you, like in secret and connect only when it is mutual. Real connections, in the same place.',
         'ping.link': 'Visit ping-dating.com',
         'sequro.desc': 'A zero-knowledge password manager. Your keys are encrypted on your own device and never leave it — not even we can see them. Real security, without the hassle.',
