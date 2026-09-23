@@ -205,6 +205,7 @@
 
     /* ── Products ── */
     .products { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; }
+    .products > .card:last-child:nth-child(odd) { grid-column: 1 / -1; }
 
     .card {
       position: relative;
@@ -452,6 +453,35 @@
           </a>
         </article>
 
+        <!-- Vitalia — building -->
+        <article class="card card--live" data-reveal>
+          <span class="card__tag card__tag--building">
+            <span class="dot" aria-hidden="true"></span>
+            <span data-i18n="badge.building">En construcción</span>
+          </span>
+          <div class="card__logo">
+            <span class="card__logo-mark" aria-hidden="true">
+              <svg viewBox="0 0 64 64" width="38" height="38">
+                <rect width="64" height="64" rx="14" fill="#0a0e1a"/>
+                <path d="M32 12 18 28l14 26 14-26zM18 28h28" fill="none" stroke="#a8b1c6" stroke-width="2.5" stroke-linejoin="round" opacity="0.55"/>
+                <circle cx="32" cy="12" r="4.5" fill="#eef2fa"/>
+                <circle cx="18" cy="28" r="4.5" fill="#eef2fa"/>
+                <circle cx="46" cy="28" r="4.5" fill="#eef2fa"/>
+                <circle cx="32" cy="54" r="5.5" fill="#3edca0"/>
+              </svg>
+            </span>
+            <span class="card__name">Vitalia</span>
+          </div>
+          <p class="card__desc" data-i18n="vitalia.desc">
+            Tu historial médico personal, en un solo lugar privado. Guarda consultas, análisis, recetas y vacunas,
+            escanea tus documentos en papel a PDF y consulta cada registro ubicado en la parte del cuerpo a la que pertenece.
+          </p>
+          <a class="card__link" href="https://vitaliahq.com" target="_blank" rel="noopener">
+            <span data-i18n="vitalia.link">Visitar vitaliahq.com</span>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+          </a>
+        </article>
+
       </div>
     </div>
   </section>
@@ -483,6 +513,7 @@
             <h4 data-i18n="footer.products">Productos</h4>
             <a href="https://ping-dating.com" target="_blank" rel="noopener">Ping Dating</a>
             <a href="https://www.getsequro.com" target="_blank" rel="noopener">Sequro</a>
+            <a href="https://vitaliahq.com" target="_blank" rel="noopener">Vitalia</a>
           </div>
         </div>
       </div>
@@ -506,6 +537,8 @@
         'ping.link': 'Visitar ping-dating.com',
         'sequro.desc': 'Un gestor de contraseñas con arquitectura zero-knowledge. Tus claves se cifran en tu propio dispositivo y nunca salen de él: ni siquiera nosotros podemos verlas. Seguridad real, sin complicaciones.',
         'sequro.link': 'Visitar getsequro.com',
+        'vitalia.desc': 'Tu historial médico personal, en un solo lugar privado. Guarda consultas, análisis, recetas y vacunas, escanea tus documentos en papel a PDF y consulta cada registro ubicado en la parte del cuerpo a la que pertenece.',
+        'vitalia.link': 'Visitar vitaliahq.com',
         'footer.tagline': 'Construimos productos digitales que acercan a las personas.',
         'footer.products': 'Productos',
         'footer.soon': 'Próximamente',
@@ -523,6 +556,8 @@
         'ping.link': 'Visit ping-dating.com',
         'sequro.desc': 'A zero-knowledge password manager. Your keys are encrypted on your own device and never leave it — not even we can see them. Real security, without the hassle.',
         'sequro.link': 'Visit getsequro.com',
+        'vitalia.desc': 'Your personal medical records, in one private place. Keep consultations, lab results, prescriptions and vaccines, scan paper documents to PDF, and see each record mapped to the part of your body it belongs to.',
+        'vitalia.link': 'Visit vitaliahq.com',
         'footer.tagline': 'We build digital products that bring people closer.',
         'footer.products': 'Products',
         'footer.soon': 'Coming soon',
